@@ -1,1 +1,1 @@
-Welcome to the jwg-api wiki!
+Welcome to the **jwg-api** wiki!
